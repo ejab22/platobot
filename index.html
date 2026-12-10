@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlatoBot · Robots que ayudan a mi colegio y a mi comunidad</title>
+<meta name="description" content="Proyecto de robótica educativa y prototipado 3D para grado 7.º. Institución Educativa María Alfaro de Ospino, Plato (Magdalena).">
+<meta name="author" content="Eduard José Acosta Buelvas">
+<style>
+  :root { --azul:#0098CD; --oscuro:#1F4E79; --naranja:#F28C28; --claro:#E8F4FA; --gris:#5b6670; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif; color:#1d2730; line-height:1.55; background:#fff; }
+  header { background: var(--oscuro); color:#fff; padding:56px 24px 40px; border-bottom:6px solid var(--naranja); }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+  header h1 { margin:0; font-size:52px; letter-spacing:.5px; }
+  header p { margin:8px 0 0; font-size:21px; opacity:.95; }
+  header .meta { font-size:15px; opacity:.85; margin-top:18px; }
+  nav { position:sticky; top:0; background:#fff; border-bottom:1px solid #dbe5ec; z-index:5; }
+  nav a { display:inline-block; padding:12px 14px; color:var(--oscuro); text-decoration:none; font-weight:bold; font-size:15px; }
+  nav a:hover { color:var(--azul); }
+  section { padding:36px 0 8px; }
+  h2 { color:var(--oscuro); font-size:28px; margin:0 0 12px; }
+  h3 { color:var(--azul); margin:20px 0 8px; }
+  .pregunta { background:var(--azul); color:#fff; border-radius:10px; padding:22px 26px; font-size:24px; font-weight:bold; margin:18px 0; }
+  .fases { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+  .fase { border-radius:10px; padding:16px; color:#fff; }
+  .fase b { display:block; font-size:18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; }
+  .card { border:1px solid #d5e3ec; border-radius:10px; padding:16px 18px; background:#fff; }
+  .card .cod { display:inline-block; background:var(--naranja); color:#fff; border-radius:6px; padding:1px 8px; font-weight:bold; font-size:13px; }
+  .card h4 { margin:8px 0 6px; color:var(--oscuro); font-size:18px; }
+  .card p { margin:0 0 10px; font-size:15px; color:#333; }
+  .btn { display:inline-block; background:var(--oscuro); color:#fff; text-decoration:none; padding:7px 13px; border-radius:6px; font-size:14px; margin:2px 4px 2px 0; }
+  .btn:hover { background:var(--azul); }
+  .btn.sec { background:var(--claro); color:var(--oscuro); }
+  table { border-collapse:collapse; width:100%; font-size:15px; }
+  th { background:var(--oscuro); color:#fff; text-align:left; padding:8px; }
+  td { border-bottom:1px solid #e1e8ee; padding:7px 8px; vertical-align:top; }
+  tr:nth-child(even) td { background:#f6fafc; }
+  .pend { color:var(--gris); font-style:italic; }
+  footer { margin-top:40px; background:var(--claro); padding:24px 0; font-size:14px; color:#33424e; }
+  code { background:#f1f4f6; padding:1px 5px; border-radius:4px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>PlatoBot</h1>
+    <p>Robots que ayudan a mi colegio y a mi comunidad</p>
+    <div class="meta">Proyecto de innovación en Tecnología e Informática · Grado 7.º · Institución Educativa María Alfaro de Ospino, Plato (Magdalena, Colombia) · Docente: Eduard José Acosta Buelvas</div>
+  </div>
+</header>
+<nav><div class="wrap">
+  <a href="#proyecto">Proyecto</a><a href="#fases">Fases</a><a href="#retos">Retos</a><a href="#recursos">Recursos</a><a href="#programas">Programas</a><a href="#enlinea">En línea</a><a href="#licencia">Licencia</a>
+</div></nav>
+
+<main class="wrap">
+<section id="proyecto">
+  <h2>El proyecto</h2>
+  <p>La institución cuenta con un kit de robótica basado en la placa micro:bit y con una impresora 3D. PlatoBot organiza esos recursos en una secuencia de doce sesiones en la que los estudiantes de grado 7.º diseñan, programan y fabrican el prototipo de un robot que responde a un problema real del colegio o del municipio, y lo presentan en la feria institucional de ciencia y tecnología.</p>
+  <div class="pregunta">¿Cómo puede un robot ayudar a resolver un problema de nuestro colegio o de Plato?</div>
+  <p>La estrategia metodológica es el Aprendizaje Basado en Proyectos con enfoque Maker. Los estudiantes trabajan en equipos de cinco con roles rotativos (coordinación, programación, diseño 3D, construcción y documentación) y registran cada prueba y cada mejora en una bitácora digital.</p>
+</section>
+
+<section id="fases">
+  <h2>Cuatro fases, doce sesiones</h2>
+  <div class="fases">
+    <div class="fase" style="background:#0098CD"><b>Fase 1 · Fundamentos</b>Sesiones 1 a 3. Algoritmos, diagramas de flujo y elección del reto.</div>
+    <div class="fase" style="background:#1F4E79"><b>Fase 2 · Robótica</b>Sesiones 4 a 6. Sensores, bucles, condicionales y variables en MakeCode.</div>
+    <div class="fase" style="background:#2E7D32"><b>Fase 3 · Diseño 3D</b>Sesiones 7 a 9. Modelado en Tinkercad y archivo STL.</div>
+    <div class="fase" style="background:#F28C28"><b>Fase 4 · Fabricación</b>Sesiones 10 a 12. Montaje, pruebas y muestra en la feria.</div>
+  </div>
+</section>
+
+<section id="retos">
+  <h2>Banco de retos</h2>
+  <table>
+    <tr><th>Reto</th><th>Problema del entorno</th><th>Qué hace el robot</th><th>Pieza 3D</th></tr>
+    <tr><td>1. Mensajero escolar</td><td>Tiempo perdido al llevar materiales entre el aula y la coordinación.</td><td>Sigue una línea y se detiene al llegar.</td><td>Bandeja porta-objetos</td></tr>
+    <tr><td>2. Patio limpio</td><td>Residuos en el patio después del descanso.</td><td>Empuja residuos a un punto de acopio evitando obstáculos.</td><td>Pala frontal</td></tr>
+    <tr><td>3. Guía de la feria</td><td>Visitantes que no saben dónde está cada stand.</td><td>Recorrido con paradas y mensajes.</td><td>Soporte para cartel</td></tr>
+    <tr><td>4. Alerta de calor</td><td>Altas temperaturas en las aulas.</td><td>Mide la temperatura y avisa si supera un umbral.</td><td>Carcasa con ventana</td></tr>
+    <tr><td>5. Cruce seguro</td><td>Congestión de motos a la salida del colegio.</td><td>Semáforo móvil que detecta peatones.</td><td>Base para señal de pare</td></tr>
+    <tr><td>6. Planchón del Magdalena</td><td>Transporte de carga en el planchón del río.</td><td>Cruza con carga y se detiene ante obstáculos.</td><td>Plataforma de carga</td></tr>
+  </table>
+</section>
+
+<section id="recursos">
+  <h2>Recursos del proyecto</h2>
+  <div class="grid">
+    <div class="card"><span class="cod">R2</span><h4>Presentación de lanzamiento del reto</h4><p>Doce diapositivas para la sesión 1: pregunta guía, reto, fases, retos, roles, evaluación y normas.</p><a class="btn" href="recursos/R2_presentacion_lanzamiento.pptx">Descargar (.pptx)</a></div>
+    <div class="card"><span class="cod">R3</span><h4>Guía visual del robot base</h4><p>Partes del robot, entradas y salidas, cómo programarlo, normas de cuidado, problemas frecuentes y vocabulario inglés-español.</p><a class="btn" href="recursos/R3_guia_visual_robot.pdf">Abrir PDF</a></div>
+    <div class="card"><span class="cod">R4</span><h4>Fichas de trabajo de las 12 sesiones</h4><p>Una ficha por sesión con la meta, los pasos y espacios de registro. Incluye la plantilla de planificación del reto.</p><a class="btn" href="recursos/R4_fichas_sesiones.pdf">Abrir PDF</a></div>
+    <div class="card"><span class="cod">R5</span><h4>Tarjetas del banco de retos</h4><p>Seis tarjetas con el problema, la misión del robot, la pieza sugerida, preguntas de empatía y criterio de éxito.</p><a class="btn" href="recursos/R5_tarjetas_banco_retos.pdf">Abrir PDF</a></div>
+    <div class="card"><span class="cod">R6</span><h4>Programas de MakeCode</h4><p>Programa de partida, ejemplos de las sesiones y una solución de referencia por reto.</p><a class="btn" href="recursos/R6_programas_makecode.pdf">Abrir PDF</a><a class="btn sec" href="#programas">Ver archivos</a></div>
+    <div class="card"><span class="cod">R7</span><h4>Guía de Tinkercad y piezas base</h4><p>Creación de la clase sin correos, medidas para que las piezas encajen, especificaciones por reto y parámetros de impresión.</p><a class="btn" href="recursos/R7_guia_tinkercad_piezas.pdf">Abrir PDF</a></div>
+    <div class="card"><span class="cod">R8</span><h4>Videotutoriales</h4><p>Guiones de cinco videos cortos: primer programa, condicionales, seguimiento de línea, Tinkercad y exportación STL.</p><a class="btn" href="recursos/R8_guiones_videotutoriales.pdf">Guiones (PDF)</a><a class="btn sec" href="#enlinea">Ver videos</a></div>
+    <div class="card"><span class="cod">R9</span><h4>Plantilla de bitácora digital</h4><p>Plantilla para cada equipo: roles, problema, árbol de descomposición, iteraciones, programa, pieza, evidencias y reflexión.</p><a class="btn" href="recursos/R9_plantilla_bitacora.pptx">Descargar (.pptx)</a></div>
+    <div class="card"><span class="cod">R10</span><h4>Instrumentos de evaluación</h4><p>Rúbricas, listas de cotejo, diana de autoevaluación, formularios, registro de observación e instrumentos de evaluación del proyecto.</p><a class="btn" href="recursos/R10_instrumentos_evaluacion.docx">Descargar (.docx)</a></div>
+    <div class="card"><span class="cod">R11</span><h4>Panel de seguimiento del aprendizaje</h4><p>Hoja de cálculo con ponderación automática, conversión a la escala del SIEE, comparación pretest-postest e indicadores del proyecto.</p><a class="btn" href="recursos/R11_panel_seguimiento.xlsx">Descargar (.xlsx)</a></div>
+    <div class="card"><span class="cod">R12</span><h4>Glosario ilustrado</h4><p>Diecisiete términos de pensamiento computacional con definición, ejemplo y bloque de programación.</p><a class="btn" href="recursos/R12_glosario_ilustrado.pdf">Abrir PDF</a></div>
+  </div>
+</section>
+
+<section id="programas">
+  <h2>Programas para MakeCode (R6)</h2>
+  <p>Abra <a href="https://makecode.microbit.org" target="_blank" rel="noopener">makecode.microbit.org</a>, cree un proyecto, pase a la vista JavaScript, pegue el programa y vuelva a Bloques.</p>
+  <table>
+    <tr><th>Archivo</th><th>Uso</th></tr>
+    <tr><td><a href="recursos/R6_programas/P0_programa_de_partida.ts">P0 · Programa de partida</a></td><td>Configuración del robot; base de todos los programas.</td></tr>
+    <tr><td><a href="recursos/R6_programas/P1_secuencia_led.ts">P1 · Secuencia de imágenes</a></td><td>Sesión 2.</td></tr>
+    <tr><td><a href="recursos/R6_programas/P2_primer_movimiento.ts">P2 · Primer movimiento</a> · <a href="recursos/R6_programas/P2b_primer_movimiento_incompleto.ts">versión para completar</a></td><td>Sesión 4.</td></tr>
+    <tr><td><a href="recursos/R6_programas/P3_medir_distancia.ts">P3 · Medir distancia</a> · <a href="recursos/R6_programas/P4_evitar_obstaculos.ts">P4 · Evitar obstáculos</a></td><td>Sesión 5.</td></tr>
+    <tr><td><a href="recursos/R6_programas/P5_seguir_linea_contar.ts">P5 · Seguir la línea y contar paradas</a></td><td>Sesión 6.</td></tr>
+    <tr><td><a href="recursos/R6_programas/R1_mensajero_escolar.ts">Reto 1</a> · <a href="recursos/R6_programas/R2_patio_limpio.ts">Reto 2</a> · <a href="recursos/R6_programas/R3_guia_feria.ts">Reto 3</a> · <a href="recursos/R6_programas/R4_alerta_calor.ts">Reto 4</a> · <a href="recursos/R6_programas/R5_cruce_seguro.ts">Reto 5</a> · <a href="recursos/R6_programas/R6_planchon_magdalena.ts">Reto 6</a></td><td>Soluciones de referencia para el docente.</td></tr>
+  </table>
+</section>
+
+<section id="enlinea">
+  <h2>Recursos en línea</h2>
+  <p>Estos recursos viven en plataformas externas y se enlazan aquí a medida que se publican.</p>
+  <table>
+    <tr><th>Recurso</th><th>Enlace</th></tr>
+    <tr><td>Proyectos compartidos de MakeCode (P0 a P5)</td><td class="pend">Enlace en preparación</td></tr>
+    <tr><td>Videotutorial 1 · Mi primer programa en MakeCode</td><td class="pend">Enlace en preparación</td></tr>
+    <tr><td>Videotutorial 2 · El robot decide: condicionales</td><td class="pend">Enlace en preparación</td></tr>
+    <tr><td>Videotutorial 3 · Seguir la línea</td><td class="pend">Enlace en preparación</td></tr>
+    <tr><td>Videotutorial 4 · Tinkercad: primer soporte</td><td class="pend">Enlace en preparación</td></tr>
+    <tr><td>Videotutorial 5 · Exportar el archivo STL</td><td class="pend">Enlace en preparación</td></tr>
+    <tr><td>Cuestionario diagnóstico · Coevaluación · Encuesta de satisfacción (Google Forms)</td><td class="pend">Enlace en preparación</td></tr>
+  </table>
+</section>
+
+<section id="licencia">
+  <h2>Autoría y licencia</h2>
+  <p>Materiales elaborados por <b>Eduard José Acosta Buelvas</b>, docente de Tecnología e Informática de la Institución Educativa María Alfaro de Ospino, como parte del Trabajo Fin de Máster del Máster Universitario en Tecnología Educativa y Competencias Digitales (UNIR).</p>
+  <p>Se distribuyen con licencia <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="noopener">Creative Commons Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional</a>: pueden copiarse y adaptarse citando al autor, sin fines comerciales y compartiendo las adaptaciones con la misma licencia.</p>
+</section>
+</main>
+<footer><div class="wrap">PlatoBot · Eduard José Acosta Buelvas · CC BY-NC-SA 4.0 · MakeCode es un servicio de Microsoft; Tinkercad es un servicio de Autodesk. Este sitio no está afiliado a esas empresas.</div></footer>
+</body>
+</html>
